@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset or the renderer, please cite the Data Descriptor and the Zenodo archive."
+title: "SynthWound: an analytic curved-surface wound dataset with rendered images, masks and verification records"
+type: dataset
+authors:
+  - family-names: "Lu"
+    given-names: "Guopei"
+    affiliation: "Nanchang Hangkong University"
+  - family-names: "Zhang"
+    given-names: "Chi"
+    affiliation: "Nanchang Hangkong University"
+  - family-names: "Han"
+    given-names: "Wenjie"
+    affiliation: "University of Michigan School of Public Health"
+  - family-names: "Zha"
+    given-names: "Yuguo"
+    affiliation: "Nanchang Hangkong University"
+doi: PENDING_NEW_ZENODO_RECORD
+version: 1.0.0
+date-released: 2026-12-11
+license: CC-BY-4.0
+repository-code: "https://github.com/HugoZha/SynthWound"
+keywords:
+  - wound area
+  - analytic ground truth
+  - synthetic dataset
+  - curved-surface measurement
+  - image segmentation
