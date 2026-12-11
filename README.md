@@ -2,7 +2,7 @@
 
 **SynthWound: an analytic curved-surface wound dataset with rendered images, masks and verification records**
 
-[![DOI](https://zenodo.org/badge/DOI/PENDING_NEW_ZENODO_RECORD.svg)](https://doi.org/PENDING_NEW_ZENODO_RECORD)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25091751.svg)](https://doi.org/10.5281/zenodo.25091751)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 SynthWound is a **data-descriptor dataset** for evaluating photographic wound-area
@@ -25,7 +25,7 @@ therefore be separated in an area-measurement pipeline.
 
 | Item | Location |
 |---|---|
-| Data archive (320 images, 320 masks, manifest, protocol, 15 result JSONs) | Zenodo record **PENDING_NEW_ZENODO_RECORD** (concept DOI PENDING_NEW_ZENODO_RECORD), CC BY 4.0 |
+| Data archive (320 images, 320 masks, manifest, protocol, 15 result JSONs) | Zenodo record **10.5281/zenodo.25091751** (concept DOI 10.5281/zenodo.25091750), CC BY 4.0 |
 | Renderer and reproduction protocol | this repository (**https://github.com/HugoZha/SynthWound**), release `v1.0.0` |
 | Manuscript | Scientific Data Data Descriptor, *SynthWound: an analytic curved-surface wound dataset with rendered images, masks and verification records* |
 
