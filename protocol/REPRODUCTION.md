@@ -1,7 +1,7 @@
 # Reproducing the SynthWound archive (release 1.0.0)
 
 Code repository: https://github.com/HugoZha/SynthWound (release `v1.0.0`).
-Data archive: Zenodo version DOI PENDING_NEW_ZENODO_RECORD (concept DOI PENDING_NEW_ZENODO_RECORD), CC BY 4.0.
+Data archive: Zenodo version DOI 10.5281/zenodo.25091751 (concept DOI 10.5281/zenodo.25091750), CC BY 4.0.
 
 1. Clone https://github.com/HugoZha/SynthWound.git and check out release `v1.0.0`.
 2. Create a Python environment and install `requirements.txt`.
