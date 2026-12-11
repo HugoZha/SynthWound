@@ -1,0 +1,39 @@
+{
+  "title": "SynthWound: an analytic curved-surface wound dataset with rendered images, masks and verification records",
+  "upload_type": "dataset",
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Guopei Lu",
+      "affiliation": "Nanchang Hangkong University"
+    },
+    {
+      "name": "Chi Zhang",
+      "affiliation": "Nanchang Hangkong University"
+    },
+    {
+      "name": "Wenjie Han",
+      "affiliation": "University of Michigan School of Public Health"
+    },
+    {
+      "name": "Yuguo Zha",
+      "affiliation": "Nanchang Hangkong University"
+    }
+  ],
+  "description": "320 programmatically rendered wound scenes on analytically known surfaces (plane 64, cylinder 192, sphere 64), each with a 384 x 384 colour image, a binary mask and an analytic curved-surface area in cm2. The archive also contains manifest.csv, a reproduction protocol and fifteen result JSON files with aggregate metrics and, where indicated, row-level numeric records. Released under CC BY 4.0. No third-party wound image, mask, point cloud or derived dataset is redistributed.",
+  "keywords": [
+    "wound area",
+    "analytic ground truth",
+    "synthetic dataset",
+    "curved-surface measurement",
+    "image segmentation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/HugoZha/SynthWound",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
